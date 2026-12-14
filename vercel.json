@@ -13,7 +13,16 @@
       ]
     },
     {
-      "source": "/(.*\\.(css|js))",
+      "source": "/styles.css",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/app.js",
       "headers": [
         {
           "key": "Cache-Control",
