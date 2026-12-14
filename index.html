@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kuromi Topup — ROS RYO Diamonds &amp; Bundles</title>
+  <meta name="description" content="Fast, safe, and instant ROS RYO top-up store by Kuromi Topup. Buy ROS RYO Diamonds, Invite Code packages, and event bundles." />
+  <link rel="icon" type="image/png" href="image/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Glows -->
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Top Announcement Bar -->
+  <div class="promo-banner">
+    <span>⚡ ROS RYO Store: Use promo code <strong>KUROMI10</strong> for 10% OFF! &nbsp;•&nbsp; Instant automated delivery 24/7</span>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Kuromi Topup Home">
+        <img src="image/logo.png" alt="Kuromi Topup Logo" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">Kuromi<span>Topup</span></span>
+          <span class="brand-tag">ROS RYO</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#event-banner">Event</a>
+        <a href="#topup-workspace">Top Up</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#event-banner">Event</a>
+      <a href="#topup-workspace">Top Up</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#faq">FAQ</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="pill-tag">
+            <span class="pulse-dot"></span>
+            ROS RYO Direct Top-Up Store
+          </div>
+          <h1>Top Up <span class="gradient-text">ROS RYO</span> Fast &amp; Easy</h1>
+          <p class="hero-subtitle">
+            Recharge ROS RYO Diamonds, Invite Code packages, and special event bundles in seconds. Just enter your ROS RYO Player ID — no password needed.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#topup-workspace" class="btn btn-primary btn-lg">Top Up ROS RYO</a>
+            <a href="#event-banner" class="btn btn-outline btn-lg">Three Kingdoms Event</a>
+          </div>
+
+          <div class="trust-row">
+            <div class="trust-item">
+              <span class="trust-icon">⚡</span>
+              <div>
+                <strong>&lt; 30 Seconds</strong>
+                <small>Instant Delivery</small>
+              </div>
+            </div>
+            <div class="trust-item">
+              <span class="trust-icon">🛡️</span>
+              <div>
+                <strong>100% Safe</strong>
+                <small>Player ID Only</small>
+              </div>
+            </div>
+            <div class="trust-item">
+              <span class="trust-icon">💜</span>
+              <div>
+                <strong>Bonus Packs</strong>
+                <small>Diamonds &amp; Invites</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="hero-card-glow" aria-hidden="true"></div>
+            <img src="image/logo.png" alt="Kuromi Topup Mascot" class="hero-mascot" />
+            <div class="hero-flash-deal">
+              <span class="deal-chip">🔥 -10% OFF</span>
+              <div class="deal-info">
+                <strong>ROS RYO: 5,000 Diamonds</strong>
+                <span>Was <s>$0.50</s> &bull; Now $0.45 Instant</span>
+              </div>
+              <button type="button" class="btn btn-primary btn-sm" id="heroQuickTopup">Buy $0.45</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Three Kingdoms Limited Event Banner -->
+    <section id="event-banner" class="section event-section">
+      <div class="container">
+        <div class="event-banner-card">
+          <div class="event-sun" aria-hidden="true"></div>
+          <div class="event-grid">
+            <div class="event-info">
+              <div class="event-kicker">
+                <span class="event-seal">三</span>
+                <span>ROS RYO LIMITED EVENT &bull; THREE KINGDOMS</span>
+              </div>
+              <h2>DIAO CHAN <span class="event-amp">&amp;</span> LÜ BU</h2>
+              <p class="event-desc">
+                Choose <strong>DIAO CHAN (♀ Girl)</strong> or <strong>LÜ BU (♂ Boy)</strong> — each bundle includes the Outfit Set, <strong>PP19 Water Shark</strong> skin, and <strong>+100,000 Diamonds</strong>.
+              </p>
+
+              <div class="event-timer-box">
+                <span class="event-timer-label">Time Remaining</span>
+                <strong class="event-countdown" id="eventCountdown">Loading...</strong>
+                <small>Ends 18 Dec 2026 &bull; 00:00 (Cambodia Time)</small>
+              </div>
+            </div>
+
+            <div class="event-showcase">
+              <div class="event-stage" aria-label="Three Kingdoms Event Preview">
+                <div class="stage-sun" aria-hidden="true"></div>
+                <img src="image/Event/KINGDOM/dc-model.png" alt="Diao Chan Model" class="stage-model stage-dc" />
+                <img src="image/Event/KINGDOM/pp19-water-shark.png" alt="PP19 Water Shark Skin" class="stage-gun" />
+                <img src="image/Event/KINGDOM/lb-model.png" alt="Lü Bu Model" class="stage-model stage-lb" />
+              </div>
+
+              <div class="event-rewards">
+                <div class="reward-chip">
+                  <img src="image/Event/KINGDOM/dc-set.png" alt="Diao Chan Set" class="reward-thumb" />
+                  <div>
+                    <strong>Diao Chan Set</strong>
+                    <small>Three Kingdoms Outfit</small>
+                  </div>
+                </div>
+                <div class="reward-chip">
+                  <img src="image/Event/KINGDOM/pp19-water-shark.png" alt="PP19 Water Shark" class="reward-thumb" />
+                  <div>
+                    <strong>PP19 Water Shark</strong>
+                    <small>Event Gun Skin</small>
+                  </div>
+                </div>
+                <div class="reward-chip">
+                  <img src="image/Event/KINGDOM/lb-set.png" alt="Lü Bu Set" class="reward-thumb" />
+                  <div>
+                    <strong>Lü Bu Set</strong>
+                    <small>Three Kingdoms Outfit</small>
+                  </div>
+                </div>
+                <div class="reward-chip reward-chip-gem">
+                  <img src="image/daimond/100k.png" alt="100,000 Bonus Diamonds" class="reward-thumb" />
+                  <div>
+                    <strong>+100,000 Diamonds</strong>
+                    <small>Bonus Included</small>
+                  </div>
+                </div>
+              </div>
+
+              <div class="event-cta-bar">
+                <div class="event-price-tag">
+                  <strong>$4.50</strong>
+                  <span>USD each &bull; Set + PP19 Shark + 100,000 Diamonds</span>
+                </div>
+                <button type="button" class="btn btn-event btn-lg" id="eventBuyNowBtn">
+                  Buy Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive ROS RYO Top-Up Workspace -->
+    <section id="topup-workspace" class="section workspace-section">
+      <div class="container">
+        <div class="workspace-header">
+          <div class="selected-game-banner" id="selectedGameBanner">
+            <!-- Filled by app.js -->
+          </div>
+        </div>
+
+        <div class="workspace-grid">
+          <!-- Left Column: Steps 1 - 3 -->
+          <div class="workspace-steps">
+            <!-- Step 1: Account Details -->
+            <div class="panel">
+              <div class="panel-title">
+                <span class="step-num">1</span>
+                <div>
+                  <h3>Enter ROS RYO Account</h3>
+                  <p id="accountHelpText">Enter your ROS RYO Player ID and In-Game Name so diamonds arrive immediately.</p>
+                </div>
+              </div>
+
+              <div class="account-inputs" id="accountInputs">
+                <!-- Dynamic inputs rendered by app.js -->
+              </div>
+
+              <div class="verify-row">
+                <button type="button" class="btn btn-outline btn-sm" id="verifyIdBtn">Check Player ID</button>
+                <span class="verify-status" id="verifyStatus" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <!-- Step 2: Select Package -->
+            <div class="panel">
+              <div class="panel-title panel-title-split">
+                <div class="panel-title-left">
+                  <span class="step-num">2</span>
+                  <div>
+                    <h3>Select ROS RYO Package</h3>
+                    <p>Choose Instant Diamonds, Invite Code packs, or Event Bundles.</p>
+                  </div>
+                </div>
+
+                <div class="category-tabs pkg-tabs" role="tablist" aria-label="Package Categories">
+                  <button type="button" class="cat-tab active" data-pkg-cat="all" role="tab" aria-selected="true">All</button>
+                  <button type="button" class="cat-tab" data-pkg-cat="diamonds" role="tab" aria-selected="false">Diamonds</button>
+                  <button type="button" class="cat-tab" data-pkg-cat="bundles" role="tab" aria-selected="false">Invite &amp; Bundles</button>
+                </div>
+              </div>
+
+              <div class="event-bundles-grid" id="eventBundlesGrid">
+                <!-- Diao Chan (Girl) & Lu Bu (Boy) event bundles rendered by app.js -->
+              </div>
+
+              <div class="packages-grid" id="packagesGrid">
+                <!-- Dynamic packages rendered by app.js -->
+              </div>
+            </div>
+
+            <!-- Step 3: Payment Method -->
+            <div class="panel">
+              <div class="panel-title">
+                <span class="step-num">3</span>
+                <div>
+                  <h3>Payment Method</h3>
+                  <p>Pay instantly via KHQR (ABA, ACLEDA, Wing &amp; Bakong).</p>
+                </div>
+              </div>
+
+              <div class="payments-grid" id="paymentsGrid">
+                <!-- Dynamic payment methods rendered by app.js -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Sticky Order Summary -->
+          <aside class="workspace-summary">
+            <div class="panel summary-card">
+              <h3>Order Summary</h3>
+
+              <div class="summary-rows">
+                <div class="summary-row">
+                  <span>Game</span>
+                  <strong id="summaryGame">ROS RYO</strong>
+                </div>
+                <div class="summary-row">
+                  <span>Player ID &amp; Name</span>
+                  <strong id="summaryPlayer">Not entered</strong>
+                </div>
+                <div class="summary-row">
+                  <span>Package</span>
+                  <strong id="summaryPackage">Select a package</strong>
+                </div>
+                <div class="summary-row">
+                  <span>Payment</span>
+                  <strong id="summaryPayment">Select payment</strong>
+                </div>
+              </div>
+
+              <div class="promo-box">
+                <label for="promoInput" class="sr-only">Promo Code</label>
+                <input type="text" id="promoInput" placeholder="Promo code (e.g. KUROMI10)" maxlength="20" />
+                <button type="button" class="btn btn-outline btn-sm" id="applyPromoBtn">Apply</button>
+              </div>
+              <p class="promo-feedback" id="promoFeedback" aria-live="polite"></p>
+
+              <div class="summary-totals">
+                <div class="summary-row">
+                  <span>Subtotal</span>
+                  <span id="summarySubtotal">$0.00</span>
+                </div>
+                <div class="summary-row" id="discountRow" hidden>
+                  <span>Discount</span>
+                  <span class="discount-text" id="summaryDiscount">-$0.00</span>
+                </div>
+                <div class="summary-row">
+                  <span>Service Fee</span>
+                  <span id="summaryFee">$0.00</span>
+                </div>
+                <div class="summary-divider"></div>
+                <div class="summary-row total-row">
+                  <span>Total</span>
+                  <strong id="summaryTotal">$0.00</strong>
+                </div>
+              </div>
+
+              <button type="button" class="btn btn-primary btn-block btn-lg" id="checkoutBtn">
+                Buy Now
+              </button>
+              <p class="checkout-note" id="checkoutNote">
+                Instant KHQR checkout &amp; fast ROS RYO delivery.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="section">
+      <div class="container">
+        <div class="section-header centered">
+          <h2>How ROS RYO Top-Up Works</h2>
+          <p>Three simple steps to receive your ROS RYO Diamonds and bundles fast.</p>
+        </div>
+
+        <div class="steps-cards">
+          <div class="info-card">
+            <span class="info-badge">01</span>
+            <h3>Enter ID &amp; Name</h3>
+            <p>Input your ROS RYO Player ID and In-Game Name. Your account password is never required.</p>
+          </div>
+          <div class="info-card">
+            <span class="info-badge">02</span>
+            <h3>Pick Diamonds or Bundle</h3>
+            <p>Choose an Instant Diamond pack, Invite Code package, or Event Bundle, then pick your payment method.</p>
+          </div>
+          <div class="info-card">
+            <span class="info-badge">03</span>
+            <h3>Receive In-Game Mail</h3>
+            <p>Once confirmed, your order ID is generated right away and rewards are delivered to your ROS RYO mailbox.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section">
+      <div class="container faq-container">
+        <div class="section-header centered">
+          <h2>Frequently Asked Questions</h2>
+          <p>Quick answers about ROS RYO top-ups, Invite Codes, and delivery.</p>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <details class="faq-item" open>
+            <summary>How fast will I receive my ROS RYO Diamonds?</summary>
+            <p>Most ROS RYO orders are delivered automatically within 5 to 30 seconds after confirmation via in-game mail.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Where do I find my ROS RYO Player ID?</summary>
+            <p>Open ROS RYO, tap your player profile avatar in the lobby, and copy your Player ID or exact in-game username.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do Invite Code + Diamonds packages work?</summary>
+            <p>Invite Code packages include an activation invite code for registration along with bonus Diamonds credited once your account is active.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="image/logo.png" alt="Kuromi Topup" />
+        <div>
+          <strong>Kuromi Topup — ROS RYO</strong>
+          <p>Fast, &amp; reliable ROS RYO top-ups.</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#event-banner">Event</a>
+        <a href="#topup-workspace">Top Up</a>
+        <a href="#how-it-works">Guide</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <p class="footer-copy">&copy; <span id="currentYear"></span> Kuromi Topup. All trademarks belong to their respective owners.</p>
+    </div>
+  </footer>
+
+  <!-- Checkout / Receipt Modal -->
+  <div class="modal-backdrop" id="checkoutModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeCheckoutModal" aria-label="Close modal">&times;</button>
+      <div id="checkoutModalBody">
+        <!-- Populated by app.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
